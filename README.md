@@ -2,6 +2,8 @@
 
 UB Sort Labs is a high-performance, polyglot sorting algorithm analyzer and performance profiler. The backend orchestrates the compilation, execution, and metric-gathering of sorting algorithms written in 7 different programming languages. By tracking execution speed, raw comparison operations, and array swaps, it provides deep statistical comparisons of language runtimes and algorithmic complexity.
 
+![UB Sort Labs benchmark service preview](./preview.png)
+
 ---
 
 ## 🚀 Polyglot Engine Architecture
